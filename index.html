@@ -260,8 +260,8 @@ a{color:inherit;text-decoration:none}
         <div class="tl"><span class="td">}</span></div>
         <div class="term-hr"></div>
         <div class="stat-row">
-          <div class="stat"><div class="n">10+</div><div class="l">Projetos</div></div>
-          <div class="stat"><div class="n">10+</div><div class="l">Tecnologias</div></div>
+          <div class="stat"><div class="n">13+</div><div class="l">Projetos</div></div>
+          <div class="stat"><div class="n">20+</div><div class="l">Tecnologias</div></div>
           <div class="stat"><div class="n">Git</div><div class="l">Versionamento</div></div>
           <div class="stat"><div class="n">∞</div><div class="l">Dedicação</div></div>
         </div>
@@ -339,7 +339,7 @@ a{color:inherit;text-decoration:none}
           <span class="sk-item"><img src="./icons/express-original.svg" class="inv">Express</span>
           <span class="sk-item"><img src="./icons/mongodb-original.svg">MongoDB</span>
           <span class="sk-item"><img src="./icons/firebase-original.svg">Firebase</span>
-          <span class="sk-item"><img src="./icons/java-original.svg">Java</span>
+          <span class="sk-item"><img src="./icons/java-original.svg">Java (acadêmico)</span>
           <span class="sk-item">⚡ APIs REST</span>
           <span class="sk-item">🐘 PostgreSQL</span>
           <span class="sk-item">🟢 Supabase</span>
@@ -358,7 +358,7 @@ a{color:inherit;text-decoration:none}
           <span class="sk-item">✨ Google Gemini API</span>
           <span class="sk-item">🧠 Anthropic API</span>
           <span class="sk-item">⚙️ GitHub Actions</span>
-          <span class="sk-item">🤖 N8N</span>
+          <span class="sk-item">💬 WhatsApp API</span>
         </div>
       </div>
       <div class="sk-card reveal in">
@@ -377,6 +377,9 @@ a{color:inherit;text-decoration:none}
           <span class="sk-item">🎬 GSAP</span>
           <span class="sk-item">🍞 Bun</span>
           <span class="sk-item">🎛️ Radix UI</span>
+          <span class="sk-item">🐳 Docker</span>
+          <span class="sk-item">🐳 Docker Compose</span>
+          <span class="sk-item">🧪 Pytest</span>
         </div>
       </div>
     </div>
@@ -390,18 +393,45 @@ a{color:inherit;text-decoration:none}
     <div class="reveal in">
       <div class="sec-eye">03 · projetos</div>
       <h2 class="sec-title">Trabalhos em destaque</h2>
-      <p class="sec-desc">Screenshots reais e ao vivo de cada projeto. Passe o mouse para acessar.</p>
+      <p class="sec-desc">Projetos reais em produção, de clientes e próprios. Passe o mouse para acessar.</p>
     </div>
 
     <div class="proj-wrap">
       <div class="featured reveal in">
         <div class="f-shot">
-          <img src="./Projeto/projeto-emissao-ingressos.png" alt="Sistema de Emissão de Ingressos" onerror="this.parentNode.innerHTML='<div class=&quot;fallback&quot;><span class=&quot;fb-emoji&quot;>🎟️</span><span class=&quot;fb-txt&quot;>sistema de ingressos</span></div>'">
+          <div class="fallback"><span class="fb-emoji">🎨</span><span class="fb-txt">saas de fila de tintas em tempo real</span></div>
           <div class="f-shot-ov"></div><div class="f-num">01</div>
         </div>
         <div class="f-body">
           <div>
             <div class="f-tag">★ destaque · 01</div>
+            <div class="f-title">Fila de Tintas — Prime Tintas</div>
+            <div class="f-sub">SaaS em tempo real — Cliente Real, em produção · 🔒 Privado</div>
+            <p class="f-desc">Projeto solo, do levantamento de requisitos ao deploy. Conecta o balcão à colorimetria de uma loja de tintas automotivas, em uso diário pela equipe, com assinatura mensal. Login por PIN (bcrypt, JWT e permissões por papel), rastreio de quem lançou, preparou e concluiu cada tinta, painel do gestor e controle de concorrência no banco.</p>
+            <div class="f-techs">
+              <span class="f-tech"><span class="dot"></span>React</span>
+              <span class="f-tech"><span class="dot"></span>TypeScript</span>
+              <span class="f-tech"><span class="dot"></span>Node.js</span>
+              <span class="f-tech"><span class="dot"></span>Express</span>
+              <span class="f-tech"><span class="dot"></span>PostgreSQL (Supabase, RLS)</span>
+              <span class="f-tech"><span class="dot"></span>Tailwind</span>
+              <span class="f-tech"><span class="dot"></span>Vercel + Render</span>
+            </div>
+          </div>
+          <div class="f-links">
+            <span class="fl g" style="cursor:default">🔒 projeto privado</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="featured reveal in">
+        <div class="f-shot">
+          <img src="./Projeto/projeto-emissao-ingressos.png" alt="Sistema de Emissão de Ingressos" onerror="this.parentNode.innerHTML='<div class=&quot;fallback&quot;><span class=&quot;fb-emoji&quot;>🎟️</span><span class=&quot;fb-txt&quot;>sistema de ingressos</span></div>'">
+          <div class="f-shot-ov"></div><div class="f-num">02</div>
+        </div>
+        <div class="f-body">
+          <div>
+            <div class="f-tag">★ destaque · 02</div>
             <div class="f-title">Sistema de Emissão de Ingressos</div>
             <div class="f-sub">Backend/Full Stack — Cliente Real</div>
             <p class="f-desc">Sistema completo de venda de ingressos em produção real: pagamento via Pix e Cartão (Mercado Pago) com confirmação automática por webhook, emissão de ingresso digital com QR Code por e-mail, check-in em tempo real e proteção contra concorrência (lock a nível de banco) para evitar overselling de vagas. Projeto usado para eventos reais de clientes — a demonstração ao vivo fica reservada, mas o código-fonte está aberto no GitHub.</p>
@@ -423,11 +453,11 @@ a{color:inherit;text-decoration:none}
       <div class="featured reveal in">
         <div class="f-shot">
           <img src="./Projeto/site%20thiago%20castro.png" alt="Castro Multimarcas" onerror="this.parentNode.innerHTML=&#39;&lt;div class=&quot;fallback&quot;&gt;&lt;span class=&quot;fb-emoji&quot;&gt;🛍️&lt;/span&gt;&lt;span class=&quot;fb-txt&quot;&gt;full stack app&lt;/span&gt;&lt;/div&gt;&#39;">
-          <div class="f-shot-ov"></div><div class="f-num">02</div>
+          <div class="f-shot-ov"></div><div class="f-num">03</div>
         </div>
         <div class="f-body">
           <div>
-            <div class="f-tag">★ destaque · 02</div>
+            <div class="f-tag">★ destaque · 03</div>
             <div class="f-title">Castro Multimarcas</div>
             <div class="f-sub">Pedidos Online — Full Stack</div>
             <p class="f-desc">Plataforma completa de e-commerce com catálogo de produtos, carrinho, gestão de pedidos e painel administrativo. Arquitetura full stack com persistência real em banco de dados.</p>
@@ -457,7 +487,7 @@ a{color:inherit;text-decoration:none}
               <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/paulo-games-site" target="_blank" class="ov-btn g">github</a>
             </div>
           </div>
-          <div class="pc-meta"><span class="pc-num">// 03</span><div class="pc-ico">
+          <div class="pc-meta"><span class="pc-num">// 04</span><div class="pc-ico">
             <a href="https://paulo-games-site.vercel.app" target="_blank"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a>
             <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/paulo-games-site" target="_blank"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path></svg></a>
           </div></div>
@@ -478,7 +508,7 @@ a{color:inherit;text-decoration:none}
               <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/pigcontrol_controle_de_pigmentos" target="_blank" class="ov-btn g">github</a>
             </div>
           </div>
-          <div class="pc-meta"><span class="pc-num">// 04</span><div class="pc-ico">
+          <div class="pc-meta"><span class="pc-num">// 05</span><div class="pc-ico">
             <a href="https://pigcontrol-controle-de-pigmentos.vercel.app/" target="_blank"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a>
             <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/pigcontrol_controle_de_pigmentos" target="_blank"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path></svg></a>
           </div></div>
@@ -499,7 +529,7 @@ a{color:inherit;text-decoration:none}
               <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/marmita_App" target="_blank" class="ov-btn g">github</a>
             </div>
           </div>
-          <div class="pc-meta"><span class="pc-num">// 05</span><div class="pc-ico">
+          <div class="pc-meta"><span class="pc-num">// 06</span><div class="pc-ico">
             <a href="https://marmita-app.vercel.app/" target="_blank"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a>
             <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/marmita_App" target="_blank"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path></svg></a>
           </div></div>
@@ -520,7 +550,7 @@ a{color:inherit;text-decoration:none}
               <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS" target="_blank" class="ov-btn g">github</a>
             </div>
           </div>
-          <div class="pc-meta"><span class="pc-num">// 06</span><div class="pc-ico">
+          <div class="pc-meta"><span class="pc-num">// 07</span><div class="pc-ico">
             <a href="https://site-oxen-ti.vercel.app/" target="_blank"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a>
             <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS" target="_blank"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path></svg></a>
           </div></div>
@@ -541,7 +571,7 @@ a{color:inherit;text-decoration:none}
               <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/primeiro_site_estetica" target="_blank" class="ov-btn g">github</a>
             </div>
           </div>
-          <div class="pc-meta"><span class="pc-num">// 07</span><div class="pc-ico">
+          <div class="pc-meta"><span class="pc-num">// 08</span><div class="pc-ico">
             <a href="https://primeiro-site-estetica.vercel.app/" target="_blank"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a>
             <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/primeiro_site_estetica" target="_blank"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path></svg></a>
           </div></div>
@@ -561,9 +591,7 @@ a{color:inherit;text-decoration:none}
               <span class="ov-btn g" style="cursor:default">🔒 projeto privado</span>
             </div>
           </div>
-          <div class="pc-meta"><span class="pc-num">// 08</span><div class="pc-ico">
-            <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/controle_de_fiado_inteligente" target="_blank" title="Repositório privado"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path></svg></a>
-          </div></div>
+          <div class="pc-meta"><span class="pc-num">// 09</span><div class="pc-ico">          </div></div>
           <div class="pc-body">
             <div class="pc-title">Controle de Fiado Inteligente</div>
             <div class="pc-sub">SaaS — Cliente Real · 🔒 Privado</div>
@@ -581,7 +609,7 @@ a{color:inherit;text-decoration:none}
               <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/efood_restaurantes" target="_blank" class="ov-btn g">github</a>
             </div>
           </div>
-          <div class="pc-meta"><span class="pc-num">// 09</span><div class="pc-ico">
+          <div class="pc-meta"><span class="pc-num">// 10</span><div class="pc-ico">
             <a href="https://efood-restaurantes-eight.vercel.app/" target="_blank"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a>
             <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/efood_restaurantes" target="_blank"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path></svg></a>
           </div></div>
@@ -602,7 +630,7 @@ a{color:inherit;text-decoration:none}
               <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/jogo_flapp_bird" target="_blank" class="ov-btn g">github</a>
             </div>
           </div>
-          <div class="pc-meta"><span class="pc-num">// 10</span><div class="pc-ico">
+          <div class="pc-meta"><span class="pc-num">// 11</span><div class="pc-ico">
             <a href="https://jogo-flapp-bird.vercel.app/" target="_blank"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a>
             <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/jogo_flapp_bird" target="_blank"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path></svg></a>
           </div></div>
@@ -623,13 +651,13 @@ a{color:inherit;text-decoration:none}
               <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/site_lugardastintas" target="_blank" class="ov-btn g">github</a>
             </div>
           </div>
-          <div class="pc-meta"><span class="pc-num">// 11</span><div class="pc-ico">
+          <div class="pc-meta"><span class="pc-num">// 12</span><div class="pc-ico">
             <a href="https://site-lugardastintas.vercel.app/" target="_blank"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a>
             <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/site_lugardastintas" target="_blank"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path></svg></a>
           </div></div>
           <div class="pc-body">
             <div class="pc-title">Lugar das Tintas</div>
-            <div class="pc-sub">E-commerce — Cliente Real</div>
+            <div class="pc-sub">Catálogo online — Loja da família</div>
             <p class="pc-desc">Catálogo online para loja de tintas com layout moderno, responsivo e foco em conversão de vendas.</p>
             <div class="pc-techs"><span class="pc-tech">HTML5</span><span class="pc-tech">CSS3</span><span class="pc-tech">JavaScript</span><span class="pc-tech">Bootstrap</span></div>
           </div>
@@ -640,7 +668,7 @@ a{color:inherit;text-decoration:none}
           <div class="pc-shot">
             <div class="pc-fallback"><span class="pc-fb-emoji">🤖</span><span class="pc-fb-txt">bot de curadoria de vagas com ia</span></div>
           </div>
-          <div class="pc-meta"><span class="pc-num">// 12</span><div class="pc-ico">
+          <div class="pc-meta"><span class="pc-num">// 13</span><div class="pc-ico">
             <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/vaga-radar" target="_blank"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path></svg></a>
           </div></div>
           <div class="pc-body">
@@ -648,6 +676,22 @@ a{color:inherit;text-decoration:none}
             <div class="pc-sub">Bot de Curadoria de Vagas com IA — Projeto Próprio</div>
             <p class="pc-desc">Bot que monitora feeds públicos de vagas remotas e filtra por perfil em duas camadas — palavra-chave (pré-filtro de custo zero) e classificação semântica via LLM (Gemini) — notificando as compatíveis no Telegram. Roda de forma autônoma via automação agendada no GitHub Actions, com histórico persistido para evitar duplicatas.</p>
             <div class="pc-techs"><span class="pc-tech">Python</span><span class="pc-tech">GitHub Actions</span><span class="pc-tech">Google Gemini API</span><span class="pc-tech">Telegram API</span><span class="pc-tech">Serverless</span></div>
+          </div>
+        </div>
+
+        <!-- Portal de Solicitações Internas -->
+        <div class="pc reveal in">
+          <div class="pc-shot">
+            <div class="pc-fallback"><span class="pc-fb-emoji">📋</span><span class="pc-fb-txt">portal de solicitações internas</span></div>
+          </div>
+          <div class="pc-meta"><span class="pc-num">// 14</span><div class="pc-ico">
+            <a href="https://github.com/PAULO-VICTOR-SILVA-SANTOS/portal-solicitacoes" target="_blank"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path></svg></a>
+          </div></div>
+          <div class="pc-body">
+            <div class="pc-title">Portal de Solicitações Internas</div>
+            <div class="pc-sub">Projeto Técnico</div>
+            <p class="pc-desc">API com JWT e 13 testes automatizados; o ambiente completo sobe com um comando.</p>
+            <div class="pc-techs"><span class="pc-tech">FastAPI</span><span class="pc-tech">PostgreSQL</span><span class="pc-tech">React</span><span class="pc-tech">Docker Compose</span><span class="pc-tech">Pytest</span></div>
           </div>
         </div>
 
